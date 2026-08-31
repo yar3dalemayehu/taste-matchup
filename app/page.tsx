@@ -2,6 +2,7 @@ import { getServerSession } from "next-auth";
 import { redirect } from "next/navigation";
 import { authOptions } from "@/lib/auth";
 import SignInButton from "./sign-in-button";
+import Footer from "./footer";
 
 export default async function Home() {
   const session = await getServerSession(authOptions);
@@ -25,6 +26,7 @@ export default async function Home() {
         We only ever read your top artists — never your playlists, and we
         never post on your behalf.
       </p>
+      <Footer />
     </main>
   );
 }

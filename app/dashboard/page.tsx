@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useSession, signOut } from "next-auth/react";
 import { useRouter } from "next/navigation";
 import MatchDial from "../dial";
+import Footer from "../footer";
 
 type Match = {
   spotifyId: string;
@@ -119,6 +120,7 @@ export default function Dashboard() {
           </li>
         ))}
       </ul>
+      <Footer />
     </main>
   );
 }
