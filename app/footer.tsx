@@ -8,7 +8,7 @@ export default function Footer() {
         fontFamily: "inherit",
         fontSize: "0.9rem",
         color: "#fff",
-        borderTop: "1px solid #e0e0e0",
+        borderTop: "1px solid #33322E",
       }}
     >
       <p
