@@ -22,7 +22,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Runout — match on taste",
+  title: "Runout - match on taste",
   description: "Find people who listen like you do.",
 };
 
