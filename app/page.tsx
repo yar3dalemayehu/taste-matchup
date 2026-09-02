@@ -16,15 +16,13 @@ export default async function Home() {
       </h1>
       <p className="text-muted mt-5 max-w-md">
         Runout reads your top artists and genres from Spotify and matches you
-        with listeners whose taste actually overlaps with yours — no quizzes,
-        no swiping.
+        with listeners whose taste actually overlaps with yours.
       </p>
       <div className="mt-10">
         <SignInButton />
       </div>
       <p className="text-xs text-muted mt-6 max-w-sm">
-        We only ever read your top artists — never your playlists, and we
-        never post on your behalf.
+        We only ever read your top artists, never your playlists.
       </p>
       <Footer />
     </main>
